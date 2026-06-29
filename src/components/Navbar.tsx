@@ -22,7 +22,7 @@ const Navbar = () => {
         {/* Left Logo - Wrapped in an elegant cream plaque for contrast */}
         <Link href="/" className="bg-[#faf7f2] px-4 py-2 rounded-2xl border border-accent-gold/25 flex items-center hover:opacity-95 transition-all duration-300 shadow-sm">
           <Image
-            src="/logo.jpeg"
+            src="/rajasthallilogo.png"
             alt="Rajasthalii"
             width={160}
             height={64}
